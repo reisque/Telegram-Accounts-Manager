@@ -1,0 +1,39 @@
+Project: Telegram Account Manager Bot
+
+Purpose:
+This project provides a Telegram bot interface for registering and managing Telegram accounts stored in a local SQLite database.
+
+Included files:
+- bot.py: Main application file
+- requirements.txt: Python dependencies
+- .env.example: Environment variable template
+- .gitignore: Recommended ignore list for GitHub
+- README.md: Public project documentation
+
+Setup:
+1. Install Python 3.10 or newer.
+2. Create a virtual environment.
+3. Install dependencies with: pip install -r requirements.txt
+4. Create a .env file based on .env.example
+5. Fill in BOT_TOKEN, API_ID, API_HASH, and ADMIN_ID
+6. Run the bot with: python bot.py
+
+Important security notes:
+- Never upload .env to GitHub
+- Never commit real bot tokens, API hashes, or personal session strings
+- Rotate any credentials that were previously exposed in older versions
+
+Suggested GitHub repository contents:
+- bot.py
+- README.md
+- requirements.txt
+- .gitignore
+- .env.example
+- instructions.mb
+
+Suggested future improvements:
+- Add admin commands for exporting accounts
+- Replace in-memory state with a persistent flow store
+- Add account search and pagination
+- Add better status diagnostics
+- Add structured logging and backup routines
